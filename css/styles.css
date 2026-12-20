@@ -206,3 +206,47 @@ header h1 {
   padding: 1;
 }
 }
+.inquiry-content {
+    justify-content: flex-start;
+}
+
+.inquiry-content h2 {
+    margin-bottom: 0;
+}
+
+.inquiry-content > p {
+    margin-top: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+select {
+    border-radius: 20px;
+    padding: 8px 12px;
+}
+
+textarea {
+   border-radius: 15px; 
+    padding: 10px;
+}
+
+button[type="submit"] {
+    padding: 12px 30px;
+    font-size: 16px;
+}
+
+#inquiry-message,
+#login-message {
+    color: #245A81;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+

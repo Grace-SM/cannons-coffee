@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cannons Coffee - Inquiry</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <header>
+
+            <img src="images/logo-nav.png" alt="cannons coffee logo, Beans of Joy">
+            <h1>CANNONS COFFEE</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="latte.html">Coffee</a></li>
+                    <li><a href="https://layalicoffeehouse.com/" target="_blank">About</a></li>
+                    <li><a href="mailto:graceprojectsinc@gmail.com">Contact</a></li>
+                    <li><a href="inquiry.html">Inquiry</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </nav>
+
+
+        </header>
+
+        <main>
+
+            <section class="hero">
+
+                <img src="images/inquiry.jpg" alt="Barista making coffee">
+
+
+                <div class="hero-content inquiry-content">
+                    <h2> Inquiry Form</h2>
+                    <p>Interested in our coffee or joining our team?
+                        We'd love to hear from you!</p>
+
+                    <form>
+                        <div>
+                            <br />
+                            <label for="name">Name:</label>
+                            <input type="text" id="name" name="name" required />
+                        </div>
+                        <br />
+                        <div>
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required />
+                        </div>
+                        <br />
+
+                        <div>
+                            <label for="telNo">Phone Number</label>
+                            <input type="tel" id="telNo" name="tel" />
+                        </div>
+                        <br />
+                        <div>
+                            <label for="comments">Comments:</label>
+                            <textarea id="comments" name="comments"></textarea>
+                        </div>
+<br />
+                        <div>
+                            <label for="flavor">Favorite coffee flavor:</label>
+                            <select id="flavor" name="flavor" required>
+                                <option value="">Select a flavor</option>
+                                <option value="Vanilla">Vanilla</option>
+                                <option value="Chocolate">Chocolate</option>
+                                <option value="Caramel">Caramel</option>
+                                <option value="Hazelnut">Hazelnut</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <p>What are you interested in?</p>
+
+                            <input type="radio" id="coffee" name="interest" value="Buying coffee" />
+                            <label for="coffee">Buying coffee</label>
+
+                            <input type="radio" id="employment" name="interest" value="Seeking employment" />
+                            <label for="employment">Seeking employment</label>
+                        </div>
+                        <br />
+                        <div>
+                            <button type="submit" class="button">Submit</button>
+                        </div>
+
+
+                    </form>
+                    <p id="inquiry-message"></p>
+                </div>
+            </section>
+
+
+
+        </main>
+
+        <footer>
+            <div>
+                <img src="images/logo-footer.png" alt="Cannons Coffee, Beans of Joy! Est. 2014">
+
+                <p class="footerlabel">Cannons Coffee</p>
+                <p>EST. 2014</p>
+                <p>&copy; 2026 Cannons Coffee. All rights Reserved.</p>
+            </div>
+        </footer>
+
+
+    </div>
+    <script src="custom-inquiry.js"></script>
+</body>
+
+</html>
